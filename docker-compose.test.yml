@@ -1,0 +1,10 @@
+services:
+  server-test:
+    build:
+      context: ./server
+      target: test
+
+  client-test:
+    build:
+      context: ./client
+      target: test

@@ -1,0 +1,13 @@
+{
+  "name": "simple-retro",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "docker compose up",
+    "docker:build": "docker compose build",
+    "docker:down": "docker compose down",
+    "docker:test": "docker compose -f docker-compose.test.yml up --abort-on-container-exit",
+    "docker:test:server": "docker compose -f docker-compose.test.yml run --rm server-test",
+    "docker:test:client": "docker compose -f docker-compose.test.yml run --rm client-test"
+  }
+}
