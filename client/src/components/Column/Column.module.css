@@ -1,0 +1,86 @@
+.column {
+  display: flex;
+  flex-direction: column;
+  background: #f8f9fa;
+  border-radius: 8px;
+  padding: 16px;
+  min-height: 500px;
+  flex: 1;
+  max-width: 350px;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 16px;
+  padding-bottom: 8px;
+  border-bottom: 2px solid #e9ecef;
+}
+
+.title {
+  font-size: 18px;
+  font-weight: 600;
+  margin: 0;
+  color: #495057;
+}
+
+.count {
+  background: #6c757d;
+  color: white;
+  border-radius: 12px;
+  padding: 2px 8px;
+  font-size: 12px;
+  font-weight: 600;
+  min-width: 20px;
+  text-align: center;
+}
+
+.addButton {
+  background: #28a745;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  width: 32px;
+  height: 32px;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.2s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.addButton:hover {
+  background: #218838;
+  transform: scale(1.1);
+}
+
+.cardList {
+  flex: 1;
+  min-height: 100px;
+  transition: background-color 0.2s;
+  border-radius: 4px;
+  padding: 4px;
+}
+
+.draggingOver {
+  background: rgba(0, 102, 204, 0.1);
+  border: 2px dashed #0066cc;
+}
+
+.emptyState {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 200px;
+  color: #6c757d;
+  font-style: italic;
+  text-align: center;
+}
+
+.emptyState p {
+  margin: 4px 0;
+}

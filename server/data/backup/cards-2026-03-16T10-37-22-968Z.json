@@ -1,0 +1,13 @@
+{
+  "cards": [
+    {
+      "id": "b969e301-8957-44a9-944a-b1a4d6f608af",
+      "text": "Test card",
+      "column": "todo",
+      "votes": 0,
+      "createdAt": "2026-03-16T10:29:42.953Z",
+      "updatedAt": "2026-03-16T10:29:42.953Z"
+    }
+  ],
+  "lastModified": "2026-03-16T10:29:42.957Z"
+}

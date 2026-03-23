@@ -1,0 +1,21 @@
+{
+  "cards": [
+    {
+      "id": "b969e301-8957-44a9-944a-b1a4d6f608af",
+      "text": "Test card",
+      "column": "todo",
+      "votes": 0,
+      "createdAt": "2026-03-16T10:29:42.953Z",
+      "updatedAt": "2026-03-16T10:29:42.953Z"
+    },
+    {
+      "id": "8877089a-f814-4799-bfd1-8bcf527df6af",
+      "text": "Welcome to Simple Retro Board!",
+      "column": "todo",
+      "votes": 1,
+      "createdAt": "2026-03-16T10:37:31.789Z",
+      "updatedAt": "2026-03-16T10:37:31.790Z"
+    }
+  ],
+  "lastModified": "2026-03-16T10:37:31.798Z"
+}

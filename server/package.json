@@ -1,0 +1,29 @@
+{
+  "name": "simple-retro-server",
+  "version": "1.0.0",
+  "description": "Backend API for Simple Retro Board",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "vitest",
+    "test:coverage": "vitest --coverage"
+  },
+  "keywords": ["retro", "board", "agile", "express", "api"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.19.2",
+    "cors": "^2.8.5",
+    "uuid": "^9.0.1",
+    "joi": "^17.12.2"
+  },
+  "devDependencies": {
+    "vitest": "^1.4.0",
+    "supertest": "^6.3.4"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}
